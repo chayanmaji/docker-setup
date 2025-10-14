@@ -1,0 +1,27 @@
+{
+  "name": "docker-setup",
+  "version": "1.0.0",
+  "description": "Imaginary song/movie album api",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chayanmaji/docker-setup.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chayanmaji/docker-setup.git/issues"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "joi": "^18.0.1",
+    "joi-objectid": "^4.0.2",
+    "mongoose": "^8.19.1",
+    "winston": "^3.18.3"
+  }
+}
